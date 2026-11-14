@@ -74,6 +74,18 @@ const projects = [
 		],
 	},
 	{
+		name: 'Meow Down',
+		desc: '基于 Rust + Gpui 开发Markdown编辑器，所见即所得',
+		tags: ['Rust', 'Iced', '视频播放器'],
+		link: 'https://github.com/xarzhi/MeowDown',
+		action: '查看源码',
+		logo: 'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1794132303575.png',
+		pics: [
+			'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1794132356170.png',
+			'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1794132527529.png',
+		],
+	},
+	{
 		name: 'iClick',
 		desc: '用 GPUI 写的键鼠连点器，支持模糊点击、操作间隔与循环间隔、随机延迟等。',
 		tags: ['Rust', 'GPUI', '效率工具'],

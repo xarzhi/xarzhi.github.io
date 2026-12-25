@@ -86,6 +86,21 @@ const projects = [
 		],
 	},
 	{
+		name: '小纸条',
+		desc: '基于GPUI开发的便签小工具，支持分类，窗口置顶，小巧方便',
+		tags: ['Tauri', '便签', '桌面应用'],
+		link: 'https://github.com/xarzhi/LittleNotes',
+		logo: 'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1798199097880.png',
+		action: '查看源码',
+		pics: [
+			'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1798198924647.png',
+			'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1798198930140.png',
+			'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1798198934956.png',
+			'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1798198940597.png',
+			'https://gitee.com/xarzhi/picture/raw/master/img/meowdown-1798198944412.png',
+		],
+	},
+	{
 		name: 'iClick',
 		desc: '用 GPUI 写的键鼠连点器，支持模糊点击、操作间隔与循环间隔、随机延迟等。',
 		tags: ['Rust', 'GPUI', '效率工具'],
@@ -137,18 +152,6 @@ const projects = [
 		link: 'https://github.com/xarzhi/xlighter',
 		action: '查看源码',
 		pics: ['https://gitee.com/xarzhi/picture/raw/master/img/PixPin_2026-10-22_12-23-25.png'],
-	},
-	{
-		name: 'iNote',
-		desc: '基于 Tauri 开发的便签桌面端程序，支持窗口置顶，随手记事很方便。',
-		tags: ['Tauri', '便签', '桌面应用'],
-		link: 'https://github.com/xarzhi/iNotes',
-		logo: 'https://gitee.com/xarzhi/picture/raw/master/img/inotes.png',
-		action: '查看源码',
-		pics: [
-			'https://gitee.com/xarzhi/picture/raw/master/img/PixPin_2026-10-22_12-23-17.png',
-			'https://gitee.com/xarzhi/picture/raw/master/img/PixPin_2026-10-22_12-22-34.png',
-		],
 	},
 ]
 </script>
